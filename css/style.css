@@ -1,0 +1,65 @@
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+h1, p{
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* Styling del main (Card) */
+
+.container-card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 50px;
+  width: 80%;
+  margin: 100px auto;
+} 
+
+.col-dx{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card{
+  display: flex;
+  align-items: start;
+  background-color: black;
+  /* width: fit-content; */
+}
+
+.card-detail{
+  display: flex;
+}
+
+.card-detail img{
+  width: 150px;
+}
+
+.cnt-info-member{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 30px 30px;
+  gap: 10px;
+}
+
+/* Dettagli delle card (informazione dei membri) */
+
+.cnt-info-member span{
+  color: white;
+}
+
+.name-member {
+  text-transform: uppercase;
+}
+
+.email-member{
+  color: aqua;
+}
